@@ -1,1 +1,1 @@
-[Home](https://github.com/KeiroD/AvalonScript/wiki) | [Features](https://github.com/KeiroD/AvalonScript/wiki/Features) | [Configure AvalonScript](https://github.com/KeiroD/AvalonScript/wiki/How-to-Configure-AvalonScript)
+[Home](https://github.com/KeiroD/AvalonScript/wiki) | [Features](https://github.com/KeiroD/AvalonScript/wiki/Features) | [Configure AvalonScript](https://github.com/KeiroD/AvalonScript/wiki/How-to-Configure-AvalonScript) | [Contact](https://github.com/KeiroD/AvalonScript/wiki/Contact)
