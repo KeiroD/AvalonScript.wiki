@@ -33,3 +33,15 @@ Voodoo2 was created implicitly for use with mIRC 7.x. (We personally were runnin
 
 `/npcscene` - Utilizes DarkMyst's /scene command in the active channel.
  - Syntax: `/npcscene <scene>`
+
+## The Grimoire
+
+More to be added.
+
+## Fatmouth v2
+
+More to be added.
+
+## Other Features of Voodoo
+
+More to be added.
