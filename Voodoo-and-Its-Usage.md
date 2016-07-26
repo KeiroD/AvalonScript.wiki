@@ -36,11 +36,22 @@ Voodoo2 was created implicitly for use with mIRC 7.x. (We personally were runnin
 
 ## The Grimoire
 
-More to be added.
+The Grimoire is a Voodoo utility that allows you, the roleplayer, to store multiple profiles along with their respective text settings when playing. The tabs are fairly self-explanatory, so I will not add descriptions for what those tabs do and how to use them.
+
+Below is a first-start screenshot of the Grimoire:<br>
+![Screenshot of the Grimoire](http://i.imgur.com/QL3a6Uo.png)<br><br>
+
+The `~` icon in the left corner allows you to copy an existing profile to a new profile. It will ask you for a name for the new profile. Great for when you want to just copy the text formatting but change details of the character in question.
+
+The `+` icon to the right of the `~` icon allows you to create a new profile for a character you want to create.
+
+The `-` icon to the right of the `+` icon allows you to delete a profile for a character that you no longer want.
 
 ## Fatmouth v2
 
-More to be added.
+Fatmouth v2 is a .NET application, designed to work around the limitations of `mIRC`'s character limit. Roughly `4,000` characters is the limit, if I recall correctly. This utility allows you to post *extremely* long posts, well above roughly `12-30` paragraph posts.
+
+![Screenshot of Fatmouth v2](http://i.imgur.com/7KWzIwX.png)
 
 ## Other Features of Voodoo
 
