@@ -1,6 +1,6 @@
 ## List of Features in AvalonScript
 
-1. `AvalonScript` integrates the well-known `Voodoo²` script from [VoodooScript](http://www.voodoo-script.com/), with the script working fully in every way. If you've had previous `mIRC` scripting experience and had trouble getting Voodoo to work for you, it may be a result of clashing scripts. That's not an issue here in `AvalonScript!` (Site seems to no longer exist, though...)
+1. `AvalonScript` integrates the well-known `Voodoo²` script from [VoodooScript](http://www.voodoo-script.com/), with the script working fully in every way. If you've had previous `mIRC` scripting experience and had trouble getting Voodoo to work for you, it may be a result of clashing scripts. That's not an issue here in `AvalonScript`! (Site seems to no longer exist, though...)
 2. A highlight manager that enables you to keep track of highlights across multiple networks in one handy window!
 3. An auto-ident, ghost, join script that works across multiple networks. This allows you to configure mIRC to automatically identify yourself and join various channels as soon as you start mIRC and tell it to connect to your usual servers.
 4. A lag-bar system that helps you keep track of lag across multiple networks. Handy for when you're not sure if your posts are going through slowly, or if posts are coming through slowly for whatever reason.
