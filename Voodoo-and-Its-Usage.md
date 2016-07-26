@@ -1,6 +1,6 @@
 # Introduction
 
-Voodoo2 was created implicitly for use with mIRC 7.x. (We personally were running mIRC 7.27 and 7.29 during the development of this script.) It's entirely possible that Voodoo2 will work with older versions of mIRC, but we cannot guarantee that it will. I will not offer support for older versions. It's recommended that you update your copy of mIRC.
+Voodoo2 was created implicitly for use with mIRC 7.x. (We personally were running mIRC 7.45 during the development of this script.) It's entirely possible that Voodoo2 will work with older versions of mIRC, but we cannot guarantee that it will. I will not offer support for older versions. It's recommended that you update your copy of mIRC.
 
 # Available Commands
 
