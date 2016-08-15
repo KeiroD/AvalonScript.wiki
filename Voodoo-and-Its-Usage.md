@@ -26,10 +26,10 @@
  - Syntax: `/char <profile name>`
 
 `/npcsay` - Utilizes DarkMyst's /npc command in the active channel, and cuts text accordingly. Carries colors over from the active profile in the channel.
- - Syntax: `/npcsay <npc name> : <text>`
+ - Syntax: `/npcsay #channel <npc name> : <text>`
 
 `/npcact` - Utilizes DarkMyst's /npca command in the active channel, and cuts text accordingly. This is like the default /me command and uses the action color. Carries over colors from the active profile in the channel.
- - Syntax: `/npcact <npc name> : <action>`
+ - Syntax: `/npcact #channel <npc name> : <action>`
 
 `/npcscene` - Utilizes DarkMyst's /scene command in the active channel.
  - Syntax: `/npcscene <scene>`
