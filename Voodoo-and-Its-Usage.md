@@ -25,7 +25,7 @@
 `/char` - Switches character profiles.
  - Syntax: `/char <profile name>`
 
-_*Note that the NPC commands below require that the channel mode, `+N` be enabled for this to work. e.g., if you want to utilize NPC commands in `#examplechannel`, you'd need to do `/mode #examplechannel +N` *_
+_Note that the NPC commands below require that the channel mode, `+N` be enabled for this to work. e.g., if you want to utilize NPC commands in `#examplechannel`, you'd need to do `/mode #examplechannel +N`_
 
 `/npcsay` - Utilizes DarkMyst's /npc command in the active channel, and cuts text accordingly. Carries colors over from the active profile in the channel.
  - Syntax: `/npcsay #channel <npc name> : <text>`
