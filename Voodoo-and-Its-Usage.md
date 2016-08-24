@@ -27,6 +27,8 @@
 
 _Note that the NPC commands below require that the channel mode, `+N` be enabled for this to work. e.g., if you want to utilize NPC commands in `#examplechannel`, you'd need to do `/mode #examplechannel +N`_
 
+_Note 2: If you attempt to utilize the `/scene` command in any other client, including the default `mIRC` client, you will need to modify the command to the following: `/scene : <text>` in order for it to show up properly._ 
+
 `/npcsay` - Utilizes DarkMyst's /npc command in the active channel, and cuts text accordingly. Carries colors over from the active profile in the channel.
  - Syntax: `/npcsay #channel <npc name> : <text>`
 
