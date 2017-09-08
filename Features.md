@@ -7,5 +7,6 @@
 5. A DarkEngine script that helps you barf out your computer's specifications if someone's trying to help you fix your computer, or if you just want to brag that you've got an awesome computer.
 6. A custom theme that I've written for AvalonScript. It is editable for those who are familiar with mIRC scripting.
 7. PM manager engine has been added, for those who would prefer not to deal with PMs from people that they do not wish to speak to.
+8. A `Solarize Dark` theme!
 
 More features to come as I receive requests!
