@@ -16,6 +16,6 @@ More to be added later.
 
 ## mIRC Screen
 
-This is what `AvalonScript` typically looks like when it starts for the first time. Note that in this screenshot, I'm using an alpha version of the `Solarize Dark` theme
+This is what `AvalonScript` typically looks like when it starts for the first time after you've configured the `mIRC Options Screen` above. Note that in this screenshot, I'm using an alpha version of the `Solarize Dark` theme
 
 ![AvalonScript Start](https://imgur.com/qBg97am.png)
