@@ -55,7 +55,9 @@ The `-` icon to the right of the `+` icon allows you to delete a profile for a c
 
 ## Fatmouth v2
 
-`Fatmouth v2` is a `.NET` application, designed to work around the limitations of `mIRC`'s character limit. Roughly `4,000` characters is the limit, if I recall correctly. This utility allows you to post *extremely* long posts, well above roughly `12-30` paragraph posts.
+`Fatmouth v2` is a `.NET` application, designed to work around the limitations of `mIRC`'s character limit. Roughly `4,000` characters is the limit, if I recall correctly. This utility allows you to post *extremely* long posts, well above roughly `12-30` paragraph posts. It is accessible outside of `mIRC` and is not meant to be loaded inside `mIRC`. Attempts to do this will likely cause issues.
+
+Run `Fatmouth v2` from wherever your `AvalonScript` lives and you should be able to post huge posts to IRC. :)
 
 ![Screenshot of Fatmouth v2](http://i.imgur.com/7KWzIwX.png)
 
