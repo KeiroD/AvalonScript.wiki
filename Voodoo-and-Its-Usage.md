@@ -2,6 +2,8 @@
 
 `Voodoo²` was created implicitly for use with `mIRC` 7.x. (We personally were running `mIRC` v7.45 during the development of this script.) It's entirely possible that `Voodoo²` will work with older versions of `mIRC`, but we cannot guarantee that it will. I will not offer support for older versions. It's recommended that you update your copy of `mIRC`.
 
+All of this can be accessed via right click inside `mIRC`. If you somehow manage to mess up the settings, it's a relatively simple matter to recover from that by coming back here and copying the necessary scripts to return `mIRC` to a usable state.
+
 # Available Commands
 
 `/ooc` - Prints comments in OOC brackets set by the profile.
